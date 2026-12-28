@@ -80,7 +80,3 @@ Genie's tool-calling loop (`backend/app/agent.py`) follows a three-tier decision
 - `POST /api/eval/token` creates an isolated user profile and issues a standard token unusable for any other user's data.
 
 ---
-
-## Walkthrough Log Template (Eval Failure -> Change)
-
-After running `python evals/run_evals.py --limit 30`, record one real failure observed (e.g., budget calculation forgetting GST/delivery fee, or intent #6 referencing *"Spice House 7"* while `R007` is seeded as *"Dosa Junction 7"*), what prompt/code change you made, and the before/after metric delta.
